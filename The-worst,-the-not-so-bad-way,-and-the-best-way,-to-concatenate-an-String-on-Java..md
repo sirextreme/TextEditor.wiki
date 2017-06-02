@@ -5,7 +5,7 @@ The first is that Java uses more than one separate memory. The first one is the 
 ![](https://www.yourkit.com/docs/kb/jvm_memory_structure.gif)
 
 The way that the first two are used, can significantly impact the performance of our program.
-The String is considered an object, and it cannot be deleted manually, only the Garbage collector can do it, but without the direct control of the programmer, and here is the catch, depending on what you are doing, the amount of trash that you will generate on the heap memory will be enormous that it can run out of space, throwing an exception, the java.lang.OutOfMemoryError. So, be careful, about what you do with objects in Java.
+The String is considered an object, and it cannot be deleted manually, only the Garbage collector can do it, but without the direct control of the programmer, and here is the catch, depending on what you are doing, the amount of trash that you will generate on the heap memory will be enormous that it can run out of space, throwing an exception, the `java.lang.OutOfMemoryError`. So, be careful, about what you do with objects in Java.
 
 Nonetheless, now that we have passed through the more theoretical part of it, I am going to show, which are, in order, the worst to the best way of concating a String.
 
